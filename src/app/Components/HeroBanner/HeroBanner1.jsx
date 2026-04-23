@@ -87,7 +87,7 @@ const HeroBanner1 = () => {
                                         <div className="col-12 col-xl-6 d-none d-xxl-block">
                                             <div className="banner-thumb-area" data-tilt data-animation="slideInRight"
                                                 data-duration="2s" data-delay=".9s">
-                                                <img src={item.img} alt="shape" />
+                                                <Image src={item.img} alt="shape" fill />
                                             </div>
                                         </div>
                                     </div>

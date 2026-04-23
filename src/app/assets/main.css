@@ -5168,7 +5168,7 @@ input.main-search-input::placeholder {
 /* 16.Banner */
 .banner-wrapper.style1 {
   position: relative;
-  background-image: url(/assets/img/bg/bg-placeholder.svg);
+  background-image: url(/assets/img/bg/bannerBG1_1.jpg);
 }
 .banner-wrapper.style1 .shape1_1 {
   position: absolute;

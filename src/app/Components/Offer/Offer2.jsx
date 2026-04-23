@@ -11,9 +11,9 @@ const Offer2 = () => {
       }, []);
 
       const offerItems = [
-        {img:'/assets/img/offer/offerThumb1_2.png', bgimg:'/assets/img/bg/bg-placeholder.svg', title1:'start price $25', title2:'TODAY SPACIAL FOOD', content:'limits Time Offer', addClass:'theme-btn style5'},      
-        {img:'/assets/img/offer/offerThumb1_3.png', bgimg:'/assets/img/bg/bg-placeholder.svg', title1:'start price $28', title2:'special chicken roll', content:'limits Time Offer', addClass:'theme-btn style4'},         
-        {img:'/assets/img/offer/offerThumb1_1.png', bgimg:'/assets/img/bg/bg-placeholder.svg', title1:'start price $55', title2:'SPICY FRIED CHICKEN', content:'limits Time Offer', addClass:'theme-btn style4'},         
+        {img:'/assets/img/offer/offerThumb1_2.png', bgimg:'/assets/img/bg/offerBG1_1.jpg', title1:'start price $25', title2:'TODAY SPACIAL FOOD', content:'limits Time Offer', addClass:'theme-btn style5'},      
+        {img:'/assets/img/offer/offerThumb1_3.png', bgimg:'/assets/img/bg/offerBG1_1.jpg', title1:'start price $28', title2:'special chicken roll', content:'limits Time Offer', addClass:'theme-btn style4'},         
+        {img:'/assets/img/offer/offerThumb1_1.png', bgimg:'/assets/img/bg/offerBG1_1.jpg', title1:'start price $55', title2:'SPICY FRIED CHICKEN', content:'limits Time Offer', addClass:'theme-btn style4'},         
       ]; 
 
     return (

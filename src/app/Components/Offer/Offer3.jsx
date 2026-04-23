@@ -19,7 +19,7 @@ const Offer3 = () => {
             <div className="container">
                 <div className="row gy-4">
                     <div className="col-lg-6">
-                        <div className="offer-card style1 rounded-5 wow fadeInUp" data-wow-delay="0.5s" data-background="/assets/img/bg/bg-placeholder.svg"
+                        <div className="offer-card style1 rounded-5 wow fadeInUp" data-wow-delay="0.5s" data-background="/assets/img/bg/offerBG1_1.jpg"
                             >
                             <div className="offer-content">
                                 <h6>start price $28</h6>
@@ -36,7 +36,7 @@ const Offer3 = () => {
                         </div>
                     </div>
                     <div className="col-lg-6">
-                        <div className="offer-card style1  rounded-5  wow fadeInUp" data-wow-delay="0.7s" data-background="/assets/img/bg/bg-placeholder.svg"
+                        <div className="offer-card style1  rounded-5  wow fadeInUp" data-wow-delay="0.7s" data-background="/assets/img/bg/offerBG1_1.jpg"
                            >
                             <div className="offer-content">
                                 <h6 className="text-white">start price $55</h6>

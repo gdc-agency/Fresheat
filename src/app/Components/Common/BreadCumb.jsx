@@ -3,7 +3,7 @@ import { useEffect } from "react";
 import loadBackgroudImages from "./loadBackgroudImages";
 import Link from "next/link";
 
-const FALLBACK_BG = "/assets/img/bg/bg-placeholder.svg";
+const FALLBACK_BG = "/assets/img/bg/bannerBG1_1.jpg";
 
 const BreadCumb = ({ Title, bgimg }) => {
     

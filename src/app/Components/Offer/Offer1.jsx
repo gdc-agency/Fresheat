@@ -23,7 +23,7 @@ const Offer1 = () => {
                 <div className="row gy-4">
                 {offerItems.map((item, i) => (
                     <div key={i} className="col-lg-6 col-xl-4">
-                        <div className="offer-card style1 wow fadeInUp" data-wow-delay="0.2s" data-background="/assets/img/bg/bg-placeholder.svg"
+                        <div className="offer-card style1 wow fadeInUp" data-wow-delay="0.2s" data-background="/assets/img/bg/offerBG1_1.jpg"
                             >
                             <div className="offer-content">
                                 <h6>{item.title1}</h6>
